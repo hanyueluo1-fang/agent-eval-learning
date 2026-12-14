@@ -12,6 +12,8 @@
 
 **选读 20′**
 
+- [中文导读（本仓，15 分钟）](zh/day01-anthropic-evals.md) — 先看这个再读原文，知道哪几节值得精读。
+- [社区全文翻译](https://github.com/oneRede/harness-engineering/blob/ab1fe65e56e20a770a4dcf27cb9cabc25ae08b73/works/anthropic-demystifying-evals-translation.md) — 人工翻译，可对照读。
 - [Datawhale《从零开始构建智能体》第 12 章](https://github.com/datawhalechina/hello-agents) — 中文框架，快速对照术语。
 
 **动手材料**

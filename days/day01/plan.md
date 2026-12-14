@@ -20,7 +20,7 @@ status: planned
 > 见 [shared/materials/week1.md](../../shared/materials/week1.md) 的 Day 1 一节。
 
 - 必读（60′）：[Anthropic: Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) — Introduction / The structure of an evaluation / Types of graders / Non-determinism
-- 选读（20′）：[Datawhale《从零开始构建智能体》第 12 章](https://github.com/datawhalechina/hello-agents)
+- 选读（20′）：[中文导读](shared/materials/zh/day01-anthropic-evals.md)（15 分钟）→ [Datawhale 第 12 章](https://github.com/datawhalechina/hello-agents)
 - 动手材料：`shared/notes/glossary.md` 12 条 + `math.comb` 手算 pass^k
 
 ## 任务
