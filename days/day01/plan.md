@@ -38,7 +38,7 @@ status: planned
 | 复习 | 10′ | 无（第一天），改成写「我为什么学评测」三句话 |
 | 阅读 | 60′ | Anthropic 全文 |
 | 动手 | 90′ | 术语表 + `passk.py` |
-| 写笔记 | 30′ | 读书笔记 `notes.md`（写不动的小节直接删） |
+| 写笔记 | 30′ | `notes.md` 自由记录，不限格式 |
 | 评审 | 10′ | `shared\scripts\review_doc.ps1 -Day 1` |
 
 ## 调整记录

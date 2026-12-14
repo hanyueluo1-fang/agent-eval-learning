@@ -1,6 +1,5 @@
 param(
-    [Parameter(Mandatory = $true)][int]$Day,
-    [ValidateSet('reading', 'experiment')][string]$Type = 'reading'
+    [Parameter(Mandatory = $true)][int]$Day
 )
 
 $ErrorActionPreference = 'Stop'
@@ -24,7 +23,6 @@ if ((Test-Path $planFile) -and (Test-Path $notesFile)) {
 }
 
 $tplDir = Join-Path $Root 'shared\templates'
-$notesTemplate = if ($Type -eq 'experiment') { 'notes-experiment.md' } else { 'notes.md' }
 
 function Fill-Template {
     param([string]$Path)
@@ -43,7 +41,7 @@ if (-not (Test-Path $planFile)) {
 }
 
 if (-not (Test-Path $notesFile)) {
-    $notes = Fill-Template (Join-Path $tplDir $notesTemplate)
+    $notes = Fill-Template (Join-Path $tplDir 'notes.md')
     [IO.File]::WriteAllText($notesFile, $notes, [Text.UTF8Encoding]::new($false))
     Write-Host "created: $notesFile"
 }
