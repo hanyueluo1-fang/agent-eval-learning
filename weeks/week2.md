@@ -24,11 +24,11 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 6 | 12/21 一 | GAIA 与 AgentBench | [day06](../days/day06/output.md) |
-| 7 | 12/22 二 | WebArena：功能正确性 | [day07](../days/day07/output.md) |
-| 8 | 12/23 三 | OSWorld：执行式评测 | [day08](../days/day08/output.md) |
-| 9 | 12/24 四 | BrowseComp：难而可验证 | [day09](../days/day09/output.md) |
-| 10 | 12/25 五 | 选型矩阵 v1 | [day10](../days/day10/output.md) |
+| 6 | 12/21 一 | GAIA 与 AgentBench | [day06](../days/day06/notes.md) |
+| 7 | 12/22 二 | WebArena：功能正确性 | [day07](../days/day07/notes.md) |
+| 8 | 12/23 三 | OSWorld：执行式评测 | [day08](../days/day08/notes.md) |
+| 9 | 12/24 四 | BrowseComp：难而可验证 | [day09](../days/day09/notes.md) |
+| 10 | 12/25 五 | 选型矩阵 v1 | [day10](../days/day10/notes.md) |
 
 ## 周报
 

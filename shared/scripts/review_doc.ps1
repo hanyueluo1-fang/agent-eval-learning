@@ -13,7 +13,7 @@ $days = Get-Content (Join-Path $PSScriptRoot 'days.json') -Raw -Encoding UTF8 | 
 $item = $days | Where-Object { $_.day -eq $Day } | Select-Object -First 1
 if (-not $item) { throw "day $Day not found in scripts/days.json" }
 
-$doc = Join-Path $Root ("days\day{0:D2}\output.md" -f $Day)
+$doc = Join-Path $Root ("days\day{0:D2}\notes.md" -f $Day)
 if (-not (Test-Path $doc)) { throw "doc not found: $doc; run shared\scripts\new_day.ps1 first" }
 
 $reviewDir = Join-Path $Root 'shared\reviews'

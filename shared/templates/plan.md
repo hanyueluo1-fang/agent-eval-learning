@@ -8,7 +8,7 @@ status: planned
 
 # Day {{DAY}} 计划 · {{TITLE}}
 
-> 产出文档：[output.md](output.md)。计划可以按昨天的情况调整，周验收标准不降。
+> 产出文档：[notes.md](notes.md)。计划可以按昨天的情况调整，周验收标准不降。
 
 ## 今日目标（来自 PLAN）
 
@@ -37,7 +37,7 @@ status: planned
 | 复习 | 10′ | 昨日结论 + 自测 |
 | 阅读 | 60′ | 指定章节，不扩散 |
 | 动手 | 90′ | 产出代码/数据/图 |
-| 写文档 | 30′ | 七段 output.md |
+| 写笔记 | 30′ | `notes.md`：读书笔记或实验笔记 |
 | 评审 | 10′ | `shared\scripts\review_doc.ps1 -Day {{DAY}}` |
 
 ## 调整记录

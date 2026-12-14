@@ -1,5 +1,6 @@
 param(
-    [Parameter(Mandatory = $true)][int]$Day
+    [Parameter(Mandatory = $true)][int]$Day,
+    [ValidateSet('reading', 'experiment')][string]$Type = 'reading'
 )
 
 $ErrorActionPreference = 'Stop'
@@ -15,14 +16,15 @@ New-Item -ItemType Directory -Force -Path (Join-Path $dayDir 'code') | Out-Null
 New-Item -ItemType Directory -Force -Path (Join-Path $dayDir 'artifacts') | Out-Null
 
 $planFile = Join-Path $dayDir 'plan.md'
-$outputFile = Join-Path $dayDir 'output.md'
+$notesFile = Join-Path $dayDir 'notes.md'
 
-if ((Test-Path $planFile) -and (Test-Path $outputFile)) {
+if ((Test-Path $planFile) -and (Test-Path $notesFile)) {
     Write-Host "already exists: $dayDir"
     exit 0
 }
 
 $tplDir = Join-Path $Root 'shared\templates'
+$notesTemplate = if ($Type -eq 'experiment') { 'notes-experiment.md' } else { 'notes.md' }
 
 function Fill-Template {
     param([string]$Path)
@@ -40,8 +42,8 @@ if (-not (Test-Path $planFile)) {
     Write-Host "created: $planFile"
 }
 
-if (-not (Test-Path $outputFile)) {
-    $output = Fill-Template (Join-Path $tplDir 'output.md')
-    [IO.File]::WriteAllText($outputFile, $output, [Text.UTF8Encoding]::new($false))
-    Write-Host "created: $outputFile"
+if (-not (Test-Path $notesFile)) {
+    $notes = Fill-Template (Join-Path $tplDir $notesTemplate)
+    [IO.File]::WriteAllText($notesFile, $notes, [Text.UTF8Encoding]::new($false))
+    Write-Host "created: $notesFile"
 }

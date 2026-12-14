@@ -8,7 +8,7 @@ status: planned
 
 # Day 01 计划 · 评测的解剖
 
-> 产出文档：[output.md](output.md)。计划可以按昨天的情况调整，周验收标准不降。
+> 产出文档：[notes.md](notes.md)。计划可以按昨天的情况调整，周验收标准不降。
 
 ## 今日目标（来自 PLAN）
 
@@ -38,7 +38,7 @@ status: planned
 | 复习 | 10′ | 无（第一天），改成写「我为什么学评测」三句话 |
 | 阅读 | 60′ | Anthropic 全文 |
 | 动手 | 90′ | 术语表 + `passk.py` |
-| 写文档 | 30′ | 七段 `output.md` |
+| 写笔记 | 30′ | 读书笔记 `notes.md`（写不动的小节直接删） |
 | 评审 | 10′ | `shared\scripts\review_doc.ps1 -Day 1` |
 
 ## 调整记录

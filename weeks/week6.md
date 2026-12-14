@@ -25,11 +25,11 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 26 | 1/18 一 | 在线评测与监控 | [day26](../days/day26/output.md) |
-| 27 | 1/19 二 | 回归与防过拟合 | [day27](../days/day27/output.md) |
-| 28 | 1/20 三 | 成本-质量-延迟与安全 | [day28](../days/day28/output.md) |
-| 29 | 1/21 四 | end-to-end 复跑 | [day29](../days/day29/output.md) |
-| 30 | 1/22 五 | 总复盘与终审 | [day30](../days/day30/output.md) |
+| 26 | 1/18 一 | 在线评测与监控 | [day26](../days/day26/notes.md) |
+| 27 | 1/19 二 | 回归与防过拟合 | [day27](../days/day27/notes.md) |
+| 28 | 1/20 三 | 成本-质量-延迟与安全 | [day28](../days/day28/notes.md) |
+| 29 | 1/21 四 | end-to-end 复跑 | [day29](../days/day29/notes.md) |
+| 30 | 1/22 五 | 总复盘与终审 | [day30](../days/day30/notes.md) |
 
 ## 周报与终审
 

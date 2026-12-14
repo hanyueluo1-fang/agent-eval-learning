@@ -24,11 +24,11 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 21 | 1/11 一 | 跑 baseline | [day21](../days/day21/output.md) |
-| 22 | 1/12 二 | 统计与可视化 | [day22](../days/day22/output.md) |
-| 23 | 1/13 三 | 失败分析 | [day23](../days/day23/output.md) |
-| 24 | 1/14 四 | 修一版 | [day24](../days/day24/output.md) |
-| 25 | 1/15 五 | 报告 v1 | [day25](../days/day25/output.md) |
+| 21 | 1/11 一 | 跑 baseline | [day21](../days/day21/notes.md) |
+| 22 | 1/12 二 | 统计与可视化 | [day22](../days/day22/notes.md) |
+| 23 | 1/13 三 | 失败分析 | [day23](../days/day23/notes.md) |
+| 24 | 1/14 四 | 修一版 | [day24](../days/day24/notes.md) |
+| 25 | 1/15 五 | 报告 v1 | [day25](../days/day25/notes.md) |
 
 ## 周报
 
