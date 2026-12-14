@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+*.key
+codex-bridge/
+data/large/
+runs/
+reviews/requests/*.json
+reviews/requests/*.txt
+*.log

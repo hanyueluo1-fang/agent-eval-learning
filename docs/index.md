@@ -1,0 +1,43 @@
+# 30 天进度表
+
+> 状态：⬜ 未开始 · 🟡 draft · 🟢 reviewed · 🔴 未通过
+> 评分：Codex 六维总分（满分 30）。低于 24 的，优先重读。
+
+| Day | 日期 | 主题 | 文档 | 状态 | 评分 |
+|---|---|---|---|---|---|
+| 1 | 12/14 | 评测的解剖 | [day01](week1/day01.md) | ⬜ | — |
+| 2 | 12/15 | 三类 grader 与两类评测 | [day02](week1/day02.md) | ⬜ | — |
+| 3 | 12/16 | 非确定性：pass@k 与 pass^k | [day03](week1/day03.md) | ⬜ | — |
+| 4 | 12/17 | 成本与基准批判 | [day04](week1/day04.md) | ⬜ | — |
+| 5 | 12/18 | 综述与周复盘 | [day05](week1/day05.md) | ⬜ | — |
+| 6 | 12/21 | GAIA 与 AgentBench | [day06](week2/day06.md) | ⬜ | — |
+| 7 | 12/22 | WebArena：功能正确性 | [day07](week2/day07.md) | ⬜ | — |
+| 8 | 12/23 | OSWorld：执行式评测 | [day08](week2/day08.md) | ⬜ | — |
+| 9 | 12/24 | BrowseComp：难而可验证 | [day09](week2/day09.md) | ⬜ | — |
+| 10 | 12/25 | 选型矩阵 v1 | [day10](week2/day10.md) | ⬜ | — |
+| 11 | 12/28 | SWE-bench | [day11](week3/day11.md) | ⬜ | — |
+| 12 | 12/29 | Terminal-Bench 与 BFCL | [day12](week3/day12.md) | ⬜ | — |
+| 13 | 12/30 | τ-bench | [day13](week3/day13.md) | ⬜ | — |
+| 14 | 12/31 | τ²、TheAgentCompany 与 MLE-bench | [day14](week3/day14.md) | ⬜ | — |
+| 15 | 1/1 | 基准审计与半月复盘 | [day15](week3/day15.md) | ⬜ | — |
+| 16 | 1/4 | 题库设计 | [day16](week4/day16.md) | ⬜ | — |
+| 17 | 1/5 | 代码 grader | [day17](week4/day17.md) | ⬜ | — |
+| 18 | 1/6 | LLM judge 与校准 | [day18](week4/day18.md) | ⬜ | — |
+| 19 | 1/7 | harness | [day19](week4/day19.md) | ⬜ | — |
+| 20 | 1/8 | 多轮与用户模拟 | [day20](week4/day20.md) | ⬜ | — |
+| 21 | 1/11 | 跑 baseline | [day21](week5/day21.md) | ⬜ | — |
+| 22 | 1/12 | 统计与可视化 | [day22](week5/day22.md) | ⬜ | — |
+| 23 | 1/13 | 失败分析 | [day23](week5/day23.md) | ⬜ | — |
+| 24 | 1/14 | 修一版 | [day24](week5/day24.md) | ⬜ | — |
+| 25 | 1/15 | 报告 v1 | [day25](week5/day25.md) | ⬜ | — |
+| 26 | 1/18 | 在线评测与监控 | [day26](week6/day26.md) | ⬜ | — |
+| 27 | 1/19 | 回归与防过拟合 | [day27](week6/day27.md) | ⬜ | — |
+| 28 | 1/20 | 成本-质量-延迟与安全 | [day28](week6/day28.md) | ⬜ | — |
+| 29 | 1/21 | end-to-end 复跑 | [day29](week6/day29.md) | ⬜ | — |
+| 30 | 1/22 | 总复盘与作品集 | [day30](week6/day30.md) | ⬜ | — |
+
+## 统计
+
+- 已完成：0 / 30
+- 平均分：—
+- 未关闭 blocker：见 [reports/open-issues.md](../reports/open-issues.md)
