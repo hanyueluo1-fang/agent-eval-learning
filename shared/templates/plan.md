@@ -17,9 +17,7 @@ status: planned
 
 ## 今日材料
 
-> 见 [shared/materials/week{{WEEK}}.md](../../shared/materials/week{{WEEK}}.md) 的 Day {{DAY}} 一节。
-
-- 必读（60′）：
+- 必读（60′）：篇名 + 章节 + 链接
 - 选读（20′）：
 - 动手材料：
 

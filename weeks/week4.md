@@ -2,10 +2,6 @@
 
 > 本周目标、验收清单、日程都在这一页；日目标看每天的 `dayNN.md`。
 
-## 本周材料
-
-[shared/materials/week4.md](../shared/materials/week4.md)
-
 ## 周目标
 
 把 Week 1 的评测规格变成可运行的东西：20 题题库、3 类 grader、一个 user simulator、一条能跑完的命令。
@@ -28,11 +24,11 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 16 | 1/4 一 | 题库设计 | [day16](../days/day16/notes.md) |
-| 17 | 1/5 二 | 代码 grader | [day17](../days/day17/notes.md) |
-| 18 | 1/6 三 | LLM judge 与校准 | [day18](../days/day18/notes.md) |
-| 19 | 1/7 四 | harness | [day19](../days/day19/notes.md) |
-| 20 | 1/8 五 | 多轮与用户模拟 | [day20](../days/day20/notes.md) |
+| 16 | 1/4 一 | 题库设计 | [day16](../days/day16/plan.md) |
+| 17 | 1/5 二 | 代码 grader | [day17](../days/day17/plan.md) |
+| 18 | 1/6 三 | LLM judge 与校准 | [day18](../days/day18/plan.md) |
+| 19 | 1/7 四 | harness | [day19](../days/day19/plan.md) |
+| 20 | 1/8 五 | 多轮与用户模拟 | [day20](../days/day20/plan.md) |
 
 ## 周报
 

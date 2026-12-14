@@ -3,10 +3,6 @@
 > 本周目标、验收清单、日程都在这一页；日目标看每天的 `dayNN.md`。
 > 周五同时是月目标终审日。
 
-## 本周材料
-
-[shared/materials/week6.md](../shared/materials/week6.md)
-
 ## 周目标
 
 能把离线评测接进开发流程：在线监控、回归门禁、成本权衡、安全用例，并从零复跑整套东西。
@@ -29,11 +25,11 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 26 | 1/18 一 | 在线评测与监控 | [day26](../days/day26/notes.md) |
-| 27 | 1/19 二 | 回归与防过拟合 | [day27](../days/day27/notes.md) |
-| 28 | 1/20 三 | 成本-质量-延迟与安全 | [day28](../days/day28/notes.md) |
-| 29 | 1/21 四 | end-to-end 复跑 | [day29](../days/day29/notes.md) |
-| 30 | 1/22 五 | 总复盘与终审 | [day30](../days/day30/notes.md) |
+| 26 | 1/18 一 | 在线评测与监控 | [day26](../days/day26/plan.md) |
+| 27 | 1/19 二 | 回归与防过拟合 | [day27](../days/day27/plan.md) |
+| 28 | 1/20 三 | 成本-质量-延迟与安全 | [day28](../days/day28/plan.md) |
+| 29 | 1/21 四 | end-to-end 复跑 | [day29](../days/day29/plan.md) |
+| 30 | 1/22 五 | 总复盘与终审 | [day30](../days/day30/plan.md) |
 
 ## 周报与终审
 

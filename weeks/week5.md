@@ -2,10 +2,6 @@
 
 > 本周目标、验收清单、日程都在这一页；日目标看每天的 `dayNN.md`。
 
-## 本周材料
-
-[shared/materials/week5.md](../shared/materials/week5.md)
-
 ## 周目标
 
 能独立跑出一份带置信区间、成本、延迟、失败分析的 baseline 报告，并用它指导一次修改。
@@ -28,11 +24,11 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 21 | 1/11 一 | 跑 baseline | [day21](../days/day21/notes.md) |
-| 22 | 1/12 二 | 统计与可视化 | [day22](../days/day22/notes.md) |
-| 23 | 1/13 三 | 失败分析 | [day23](../days/day23/notes.md) |
-| 24 | 1/14 四 | 修一版 | [day24](../days/day24/notes.md) |
-| 25 | 1/15 五 | 报告 v1 | [day25](../days/day25/notes.md) |
+| 21 | 1/11 一 | 跑 baseline | [day21](../days/day21/plan.md) |
+| 22 | 1/12 二 | 统计与可视化 | [day22](../days/day22/plan.md) |
+| 23 | 1/13 三 | 失败分析 | [day23](../days/day23/plan.md) |
+| 24 | 1/14 四 | 修一版 | [day24](../days/day24/plan.md) |
+| 25 | 1/15 五 | 报告 v1 | [day25](../days/day25/plan.md) |
 
 ## 周报
 

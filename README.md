@@ -46,8 +46,7 @@ shared/
   reviews/
     dayNN-codex.md   评审结果
     requests/        评审请求（脚本生成）
-  notes/             术语表、检查清单
-  materials/         每周材料清单：必读（含章节）、选读、动手材料
+  notes/             术语表、中文导读、检查清单
   templates/         计划 / 笔记 / 评审 / 周报模板
   scripts/           new_day.ps1 / review_doc.ps1 / repro.ps1
 
