@@ -25,15 +25,15 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 1 | 12/14 一 | 评测的解剖 | [day01](day01.md) |
-| 2 | 12/15 二 | 三类 grader 与两类评测 | [day02](day02.md) |
-| 3 | 12/16 三 | 非确定性：pass@k 与 pass^k | [day03](day03.md) |
-| 4 | 12/17 四 | 成本与基准批判 | [day04](day04.md) |
-| 5 | 12/18 五 | 周验收与复盘 | [day05](day05.md) |
+| 1 | 12/14 一 | 评测的解剖 | [day01](../days/day01/output.md) |
+| 2 | 12/15 二 | 三类 grader 与两类评测 | [day02](../days/day02/output.md) |
+| 3 | 12/16 三 | 非确定性：pass@k 与 pass^k | [day03](../days/day03/output.md) |
+| 4 | 12/17 四 | 成本与基准批判 | [day04](../days/day04/output.md) |
+| 5 | 12/18 五 | 周验收与复盘 | [day05](../days/day05/output.md) |
 
 ## 周报
 
-周五写：[reports/weekly/week01.md](../../reports/weekly/week01.md)
+周五写：[reports/weekly/week01.md](../shared/reports/weekly/week01.md)
 
 ## 状态
 

@@ -8,15 +8,15 @@ param(
 
 $ErrorActionPreference = 'Stop'
 
-$Root = Split-Path -Parent $PSScriptRoot
+$Root = Split-Path -Parent (Split-Path -Parent $PSScriptRoot)
 $days = Get-Content (Join-Path $PSScriptRoot 'days.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 $item = $days | Where-Object { $_.day -eq $Day } | Select-Object -First 1
 if (-not $item) { throw "day $Day not found in scripts/days.json" }
 
-$doc = Get-ChildItem (Join-Path $Root 'docs') -Recurse -Filter ("day{0:D2}.md" -f $Day) -ErrorAction SilentlyContinue | Select-Object -First 1
-if (-not $doc) { throw "doc for day $Day not found; run scripts/new_day.ps1 first" }
+$doc = Join-Path $Root ("days\day{0:D2}\output.md" -f $Day)
+if (-not (Test-Path $doc)) { throw "doc not found: $doc; run shared\scripts\new_day.ps1 first" }
 
-$reviewDir = Join-Path $Root 'reviews'
+$reviewDir = Join-Path $Root 'shared\reviews'
 $reqDir = Join-Path $reviewDir 'requests'
 New-Item -ItemType Directory -Force -Path $reqDir | Out-Null
 New-Item -ItemType Directory -Force -Path $reviewDir | Out-Null
@@ -26,10 +26,10 @@ if (Test-Path $reviewFile) {
     Move-Item -LiteralPath $reviewFile -Destination ($reviewFile + '.prev') -Force
 }
 
-$docRel = $doc.FullName.Substring($Root.Length).TrimStart('\')
+$docRel = $doc.Substring($Root.Length).TrimStart('\')
 $reviewRel = $reviewFile.Substring($Root.Length).TrimStart('\')
 
-$tpl = Get-Content (Join-Path $Root 'templates\review-request.md') -Raw -Encoding UTF8
+$tpl = Get-Content (Join-Path $Root 'shared\templates\review-request.md') -Raw -Encoding UTF8
 $tpl = $tpl.Replace('{{DAY}}', ('{0:D2}' -f $Day))
 $tpl = $tpl.Replace('{{ROOT}}', $Root)
 $tpl = $tpl.Replace('{{DOC}}', $docRel)

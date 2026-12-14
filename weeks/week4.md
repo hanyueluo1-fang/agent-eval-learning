@@ -24,15 +24,15 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 16 | 1/4 一 | 题库设计 | [day16](day16.md) |
-| 17 | 1/5 二 | 代码 grader | [day17](day17.md) |
-| 18 | 1/6 三 | LLM judge 与校准 | [day18](day18.md) |
-| 19 | 1/7 四 | harness | [day19](day19.md) |
-| 20 | 1/8 五 | 多轮与用户模拟 | [day20](day20.md) |
+| 16 | 1/4 一 | 题库设计 | [day16](../days/day16/output.md) |
+| 17 | 1/5 二 | 代码 grader | [day17](../days/day17/output.md) |
+| 18 | 1/6 三 | LLM judge 与校准 | [day18](../days/day18/output.md) |
+| 19 | 1/7 四 | harness | [day19](../days/day19/output.md) |
+| 20 | 1/8 五 | 多轮与用户模拟 | [day20](../days/day20/output.md) |
 
 ## 周报
 
-周五写：[reports/weekly/week04.md](../../reports/weekly/week04.md)
+周五写：[reports/weekly/week04.md](../shared/reports/weekly/week04.md)
 
 ## 状态
 

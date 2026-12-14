@@ -24,15 +24,15 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 21 | 1/11 一 | 跑 baseline | [day21](day21.md) |
-| 22 | 1/12 二 | 统计与可视化 | [day22](day22.md) |
-| 23 | 1/13 三 | 失败分析 | [day23](day23.md) |
-| 24 | 1/14 四 | 修一版 | [day24](day24.md) |
-| 25 | 1/15 五 | 报告 v1 | [day25](day25.md) |
+| 21 | 1/11 一 | 跑 baseline | [day21](../days/day21/output.md) |
+| 22 | 1/12 二 | 统计与可视化 | [day22](../days/day22/output.md) |
+| 23 | 1/13 三 | 失败分析 | [day23](../days/day23/output.md) |
+| 24 | 1/14 四 | 修一版 | [day24](../days/day24/output.md) |
+| 25 | 1/15 五 | 报告 v1 | [day25](../days/day25/output.md) |
 
 ## 周报
 
-周五写：[reports/weekly/week05.md](../../reports/weekly/week05.md)
+周五写：[reports/weekly/week05.md](../shared/reports/weekly/week05.md)
 
 ## 状态
 

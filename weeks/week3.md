@@ -25,15 +25,15 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 11 | 12/28 一 | SWE-bench | [day11](day11.md) |
-| 12 | 12/29 二 | Terminal-Bench 与 BFCL | [day12](day12.md) |
-| 13 | 12/30 三 | τ-bench | [day13](day13.md) |
-| 14 | 12/31 四 | τ²、TheAgentCompany 与 MLE-bench | [day14](day14.md) |
-| 15 | 1/1 五 | 基准审计与半月复盘（减半） | [day15](day15.md) |
+| 11 | 12/28 一 | SWE-bench | [day11](../days/day11/output.md) |
+| 12 | 12/29 二 | Terminal-Bench 与 BFCL | [day12](../days/day12/output.md) |
+| 13 | 12/30 三 | τ-bench | [day13](../days/day13/output.md) |
+| 14 | 12/31 四 | τ²、TheAgentCompany 与 MLE-bench | [day14](../days/day14/output.md) |
+| 15 | 1/1 五 | 基准审计与半月复盘（减半） | [day15](../days/day15/output.md) |
 
 ## 周报
 
-周五写：[reports/weekly/week03.md](../../reports/weekly/week03.md)
+周五写：[reports/weekly/week03.md](../shared/reports/weekly/week03.md)
 
 ## 状态
 

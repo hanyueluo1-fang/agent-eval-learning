@@ -5,8 +5,8 @@ __pycache__/
 .env
 *.key
 codex-bridge/
-data/large/
+shared/data/large/
 runs/
-reviews/requests/*.json
-reviews/requests/*.txt
+shared/reviews/requests/*.json
+shared/reviews/requests/*.txt
 *.log

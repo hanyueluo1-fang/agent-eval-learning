@@ -28,7 +28,7 @@
 
 | # | 月目标 | 达标证据 |
 |---|---|---|
-| M1 | 把模糊需求转成可判定的评测规格 | `eval-spec.md` 能让另一个工程师独立复现 |
+| M1 | 把模糊需求转成可判定的评测规格 | `shared/notes/eval-spec.md` 能让另一个工程师独立复现 |
 | M2 | 自己出题、自己写 grader、自己搭 harness | 20–50 题题库 + 3 类 grader + 一条命令跑完 |
 | M3 | 正确使用非确定性与统计指标 | 报告里有 pass@1、pass^k、置信区间、成本、延迟 |
 | M4 | 判断公开基准能不能信、能不能用 | 8 基准矩阵，每个结论有出处，能给出「用/借/弃」 |
@@ -55,9 +55,9 @@
 - [ ] 给自己靶子写出 8 条 grader，其中 ≥3 条可执行
 - [ ] 能解释 pass@k 与 pass^k 的差异，并各举一个适用场景
 - [ ] 能算出一次评测的 token/金额/时间成本
-- [ ] `eval-spec.md` v1 完成，含成功标准、评分器、数据来源、阈值
+- [ ] `shared/notes/eval-spec.md` v1 完成，含成功标准、评分器、数据来源、阈值
 
-**产出**：`notes/glossary.md`、`eval-spec.md`、`code/day01/passk.py`、`reports/week01.md`
+**产出**：`shared/notes/glossary.md`、`shared/notes/eval-spec.md`、`days/day01/code/passk.py`、`shared/reports/weekly/week01.md`
 
 ### Week 2（12/21–12/25）· 能读懂通用/网页/电脑类基准
 
@@ -75,7 +75,7 @@
 - [ ] 5 道自拟检索题 + 判分规则
 - [ ] 8 基准 × 8 维矩阵 v1，每个结论有出处
 
-**产出**：`data/gaia-sample.md`、`code/day07/state_assert.py`、`notes/env-bench-checklist.md`、`reports/benchmark-matrix.md`
+**产出**：`shared/data/gaia-sample.md`、`days/day07/code/state_assert.py`、`shared/notes/env-bench-checklist.md`、`shared/reports/benchmark-matrix.md`
 
 ### Week 3（12/28–1/1）· 能读懂编码/工具/多轮类基准，并能批判
 
@@ -93,7 +93,7 @@
 - [ ] 三个长任务基准的对比表 + 裁剪方案
 - [ ] 矩阵 v2：每个基准给出「用 / 借 / 弃」
 
-**产出**：`code/day12/bfcl_run.py`、`data/tau-results.csv`、`reports/halfway-review.md`
+**产出**：`days/day12/code/bfcl_run.py`、`shared/data/tau-results.csv`、`shared/reports/halfway-review.md`
 
 ### Week 4（1/4–1/8）· 能出题、能写 grader、能搭 harness
 
@@ -111,7 +111,7 @@
 - [ ] harness 一条命令跑完 20 题，trace 落盘
 - [ ] user simulator 能跑 3 个多轮 case
 
-**产出**：`data/tasks.jsonl`、`code/day17/graders.py`、`code/day18/judge.py`、`code/day19/run_eval.py`、`code/day20/user_sim.py`
+**产出**：`shared/data/tasks.jsonl`、`days/day17/code/graders.py`、`days/day18/code/judge.py`、`days/day19/code/run_eval.py`、`days/day20/code/user_sim.py`
 
 ### Week 5（1/11–1/15）· 能跑 baseline、能做统计、能写报告
 
@@ -129,7 +129,7 @@
 - [ ] 一次修改前后对比（带区间）
 - [ ] 报告达到「别人 30 分钟能复跑」
 
-**产出**：`reports/baseline-raw.csv`、`code/day22/stats.py`、`reports/failure-analysis.md`、`reports/baseline-v1.md`
+**产出**：`shared/data/raw/baseline-raw.csv`、`days/day22/code/stats.py`、`shared/reports/failure-analysis.md`、`shared/reports/baseline-v1.md`
 
 ### Week 6（1/18–1/22）· 能设计生产化方案，并完成终验
 
@@ -147,7 +147,7 @@
 - [ ] 10 条安全用例
 - [ ] `repro.ps1` 在干净环境复跑成功
 
-**产出**：`reports/monitoring.md`、`code/day27/gate.py`、`reports/safety.md`、`scripts/repro.ps1`、`reports/final.md`
+**产出**：`shared/reports/monitoring.md`、`days/day27/code/gate.py`、`shared/reports/safety.md`、`shared/scripts/repro.ps1`、`shared/reports/final.md`
 
 ---
 
@@ -263,7 +263,7 @@
 
 ## 6. 终审清单（月目标达成判定）
 
-- [ ] M1 `eval-spec.md` 能让另一个人独立复现
+- [ ] M1 `shared/notes/eval-spec.md` 能让另一个人独立复现
 - [ ] M2 20 题题库 + 标注规范 + 两人一致率 ≥90%
 - [ ] M2 3 类 grader + 单测 + 3 个错例
 - [ ] M2 judge kappa ≥0.6，有改 rubric 的过程记录
@@ -281,7 +281,7 @@
 
 - 六维 rubric：事实准确性、完整性、可复现、论证质量、自测题质量、表达，各 1–5 分。
 - PASS：无 blocker 且总分 ≥24/30；否则 REVISE。
-- 每天最多 2 轮；仍不过记 `reports/open-issues.md`，次日 30 分钟补。
+- 每天最多 2 轮；仍不过记 `shared/reports/open-issues.md`，次日 30 分钟补。
 - 评审人默认 Codex；额度受限时 DSH 代评，`reviewer` 如实填写。
 - 详见 [README](README.md) 的「评审协议」。
 
@@ -292,7 +292,7 @@
 - **D+1**：次日开头 10 分钟重读「结论」+ 重做自测。
 - **D+7**：每周一 20 分钟，重做上周任意 3 题。
 - **D+30**：Day 30 按 review 分数排序，生成重读清单。
-- `docs/index.md` 记状态与分数，低分优先重读。
+- `PROGRESS.md` 记状态与分数，低分优先重读。
 
 ---
 
