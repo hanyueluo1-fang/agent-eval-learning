@@ -2,6 +2,10 @@
 
 > 本周目标、验收清单、日程都在这一页；日目标看每天的 `dayNN.md`。
 
+## 本周材料
+
+[shared/materials/week5.md](../shared/materials/week5.md)
+
 ## 周目标
 
 能独立跑出一份带置信区间、成本、延迟、失败分析的 baseline 报告，并用它指导一次修改。

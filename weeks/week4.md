@@ -2,6 +2,10 @@
 
 > 本周目标、验收清单、日程都在这一页；日目标看每天的 `dayNN.md`。
 
+## 本周材料
+
+[shared/materials/week4.md](../shared/materials/week4.md)
+
 ## 周目标
 
 把 Week 1 的评测规格变成可运行的东西：20 题题库、3 类 grader、一个 user simulator、一条能跑完的命令。

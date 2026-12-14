@@ -15,6 +15,14 @@ status: planned
 - **结束后能做到**：用自己的话定义 task / trial / grader / transcript / outcome / harness 六个对象，并各配一个自己项目的例子；写出 `pass^k` 公式，解释 k 增大时它为什么下降。
 - **证据**：`shared/notes/glossary.md` 12 条齐全（每条含「我的项目里的对应物」）；`code/passk.py` 的输出与手算 3 组数一致。
 
+## 今日材料
+
+> 见 [shared/materials/week1.md](../../shared/materials/week1.md) 的 Day 1 一节。
+
+- 必读（60′）：[Anthropic: Demystifying evals for AI agents](https://www.anthropic.com/engineering/demystifying-evals-for-ai-agents) — Introduction / The structure of an evaluation / Types of graders / Non-determinism
+- 选读（20′）：[Datawhale《从零开始构建智能体》第 12 章](https://github.com/datawhalechina/hello-agents)
+- 动手材料：`shared/notes/glossary.md` 12 条 + `math.comb` 手算 pass^k
+
 ## 任务
 
 | 优先级 | 任务 | 时间盒 | 状态 |

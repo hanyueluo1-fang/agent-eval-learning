@@ -15,6 +15,14 @@ status: planned
 - **结束后能做到**：
 - **证据**（怎么算做到）：
 
+## 今日材料
+
+> 见 [shared/materials/week{{WEEK}}.md](../../shared/materials/week{{WEEK}}.md) 的 Day {{DAY}} 一节。
+
+- 必读（60′）：
+- 选读（20′）：
+- 动手材料：
+
 ## 任务
 
 | 优先级 | 任务 | 时间盒 | 状态 |
