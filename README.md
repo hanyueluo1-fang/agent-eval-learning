@@ -19,16 +19,38 @@
 ## 目录
 
 ```
-docs/           每日学习文档（week1..week6）
-  index.md      30 天进度表：状态、评分、链接
-notes/          术语表、清单等长期复用的笔记
-code/           每日实验代码（dayNN/）
-data/           题库、样例、跑分原始数据（大文件不进 git）
-reports/        周报、半月复盘、最终报告
-reviews/        Codex 评审输出（dayNN-codex.md）与请求（requests/）
-templates/      每日文档、评审请求、周报模板
-scripts/        new_day.ps1 / review_doc.ps1 / repro.ps1
+docs/
+  index.md            总进度：周验收 + 30 天日进度
+  weekN/
+    _week.md          周目标、必答三问、验收 checklist、本周日程
+    dayNN.md          日目标、证据、动手记录、自测、review 记录
+code/
+  dayNN/              当日实验代码
+  lib/                跨天复用（grader、harness 公共件）
+data/
+  tasks/              题库（core / extended）
+  raw/                跑分原始数据
+  samples/            公开样例、手工摘录
+reports/
+  weekly/             周报 week01..week06
+  open-issues.md      未关闭问题
+  benchmark-matrix.md 8 基准选型矩阵
+  failure-analysis.md 失败分析
+  baseline-v1.md      第一份 baseline 报告
+  final.md            最终报告
+reviews/
+  dayNN-codex.md      评审结果（DSH 代评时同名，frontmatter 标 reviewer）
+  requests/           评审请求（脚本生成）
+notes/                术语表、检查清单等长期笔记
+templates/            每日文档、评审请求、周报模板
+scripts/              new_day.ps1 / review_doc.ps1 / repro.ps1
 ```
+
+**三条组织规则**：
+
+1. **时间线用「周 / 天」**：`docs/weekN/` 是唯一按周分组的目录；天是**文件**（`dayNN.md`），不是目录。一天一份文档，路径稳定，脚本和链接不会碎。
+2. **产物线用「类型」**：`code/` 按天分目录（保留每日实验）；`data/` 按用途分（题库跨天复用，不按天切）；`reports/` 按报告分；`reviews/` 一天一份。
+3. **周和天不重复嵌套**：不搞 `weeks/w1/days/d01/code/` 这种三层，否则 D17 的 grader 被 D19 的 harness 引用时，import 路径会变成一长串时间目录。跨天复用的东西统一进 `code/lib/`。
 
 ## 每天怎么跑（3 小时）
 
