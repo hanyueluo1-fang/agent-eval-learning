@@ -3,7 +3,7 @@
 > 个人 agent 学习过程记录。
 > 30 个工作日，每天 3 小时，每天一份计划 + 一份笔记，每份笔记一遍评审（只评内容，不评格式）。
 
-**Anthropic 官方资料架构图**　[打开交互版](shared/anthropic-atlas.html) · [预览总图](shared/anthropic-atlas.png) · [精选学习路线](shared/notes/anthropic-resources.md)
+**Anthropic 官方资料架构图**　[打开交互版](https://raw.githack.com/hanyueluo1-fang/agent-eval-learning/main/shared/anthropic-atlas.html) · [预览总图](shared/anthropic-atlas.png) · [精选学习路线](shared/notes/anthropic-resources.md)
 
 用浏览器打开交互版 HTML，可离线浏览目录、搜索、筛选中文链接和导出 CSV。若在 GitHub 阅读，请先下载 HTML。点击「Agent 评测」可同时找课程、文档、工程文章和示例代码。
 

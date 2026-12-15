@@ -4,7 +4,7 @@
 
 ![Anthropic 官方资料架构图（预览）](../anthropic-atlas.png)
 
-交互版：[anthropic-atlas.html](../anthropic-atlas.html)（浏览器打开可搜索、筛选、导出）
+交互版：[打开（在线）](https://raw.githack.com/hanyueluo1-fang/agent-eval-learning/main/shared/anthropic-atlas.html)（浏览器直接打开，可搜索、筛选、导出；打不开就下载仓库里的 [anthropic-atlas.html](../anthropic-atlas.html) 本地打开）
 
 ## 从自己的目标出发
 
