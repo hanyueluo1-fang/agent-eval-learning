@@ -19,7 +19,7 @@
 
 | Day | 日期 | 主题 | 文档 | 状态 | 评分 |
 |---|---|---|---|---|---|
-| 1 | 12/15 | 评测的解剖 | [day01](days/day01/notes.md) | ⬜ | — |
+| 1 | 12/15 | 评测的解剖 | [day01](days/day01/notes.md) | 🟢 | 25 |
 | 2 | 12/16 | 三类 grader 与两类评测 | [day02](days/day02/notes.md) | ⬜ | — |
 | 3 | 12/17 | 非确定性：pass@k 与 pass^k | [day03](days/day03/notes.md) | ⬜ | — |
 | 4 | 12/18 | 成本与基准批判 | [day04](days/day04/notes.md) | ⬜ | — |
@@ -53,6 +53,6 @@
 ## 统计
 
 - 周验收：0 / 6
-- 日完成：0 / 30
-- 平均分：—
+- 日完成：1 / 30
+- 平均分：25
 - 未关闭 blocker：见 [reports/open-issues.md](shared/reports/open-issues.md)
