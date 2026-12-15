@@ -4,8 +4,6 @@
 
 ![按七类学习目的整理的二十一个官方入口](../anthropic-learning-map.png)
 
-[下载可点击的 SVG](../anthropic-learning-map.svg) 后用浏览器打开，或直接使用下方链接。
-
 ## 从自己的目标出发
 
 | 目标 | 建议顺序 | 读完能做什么 |
@@ -67,7 +65,7 @@
 | 5 | [The components of agent memory](https://www.anthropic.com/research/components-of-agent-memory) | 跨会话要保留哪些信息，何时写入和取回？ |
 | 6 | [Effective harnesses for long-running agents](https://www.anthropic.com/research/effective-harnesses-for-long-running-agents) | 上次工作停在哪里？下一轮如何验证进度并继续？ |
 | 7 | [How we built our multi-agent research system](https://www.anthropic.com/research/multi-agent-research-system) | 哪些子任务适合并行？如何合并证据，代价是什么？ |
-| 8 | [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | 怎样区分执行过程和最终结果？可对照本仓库的 [评测专题图](../anthropic-eval-learning.png) 与 [第 1 天导读](../../days/day01/guide.md) |
+| 8 | [Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) | 怎样区分执行过程和最终结果？可对照本仓库的 [第 1 天导读](../../days/day01/guide.md) |
 
 还可以按需要追踪 [开发者博客](https://claude.dev/) 的项目经验、[平台发布说明](https://platform.claude.com/docs/zh-CN/release-notes/overview) 的接口变化，以及 [Newsroom](https://www.anthropic.com/news) 的公司和产品公告。
 
@@ -79,7 +77,7 @@
 2. [成功标准与测试集](https://platform.claude.com/docs/zh-CN/test-and-evaluate/develop-tests)　写明初始状态和通过条件。例如订单 A 只退款一次、金额正确、其他订单不变。再补一题“订单已退款”，检查是否会重复操作。
 3. [工具评测实战](https://platform.claude.com/cookbook/tool-evaluation-tool-evaluation)　看官方示例如何读取任务、并行试跑和汇总结果。练习时只修改工具描述，保持任务和初始状态一致，检查失败原因有没有变化。
 
-本仓库配套材料有 [评测专题图](../anthropic-eval-learning.png)、[第 1 天导读](../../days/day01/guide.md) 和 [第 3 天的多次试跑练习](../../days/day03/plan.md)。
+本仓库配套材料有 [第 1 天导读](../../days/day01/guide.md) 和 [第 3 天的多次试跑练习](../../days/day03/plan.md)。
 
 ## 07　研究与边界
 

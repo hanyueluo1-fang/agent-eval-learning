@@ -17,9 +17,6 @@ status: planned
 
 ## 今日材料
 
-[结构图（先看）](../../shared/anthropic-evals-map.png) — 颜色表示阅读优先级：绿精读、黄跳读、蓝按需。
-[文档体系总图](../../shared/anthropic-docs-system-map.png) — 看评测在 Anthropic 全部文档里的位置。
-
 **主读（中文翻译，60′）**
 
 - [53AI：Anthropic 最新博客：构建 AI Agent 评估体系完整指南](https://www.53ai.com/news/LargeLanguageModel/2026011079580.html) — 全文翻译，按原文顺序读：评估的基本概念、评估的结构、为什么要构建评估、如何评估 AI Agent、非确定性、从零到一。重点记六个定义：task / trial / grader / transcript / outcome / harness。
