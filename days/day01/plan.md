@@ -18,6 +18,7 @@ status: planned
 ## 今日材料
 
 [结构图（先看）](../../shared/anthropic-evals-map.png) — 颜色表示阅读优先级：绿精读、黄跳读、蓝按需。
+[文档体系总图](../../shared/anthropic-docs-system-map.png) — 看评测在 Anthropic 全部文档里的位置。
 
 **主读（中文翻译，60′）**
 

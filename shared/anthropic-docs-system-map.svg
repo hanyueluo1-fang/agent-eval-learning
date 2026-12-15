@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1240" viewBox="0 0 1600 1240">
+<style>text{font-family:"Microsoft YaHei","PingFang SC","Noto Sans SC","Segoe UI",sans-serif}</style>
+<rect width="1600" height="1240" fill="#fafaf8"/>
+<text x="40" y="48" font-size="28" fill="#111827" font-weight="700" text-anchor="start">Anthropic 文档体系总图</text>
+<text x="40" y="80" font-size="13" fill="#6b7280" font-weight="normal" text-anchor="start">开发者平台（platform.claude.com/docs）· Claude Code / Agent SDK（code.claude.com/docs）· 周边资源</text>
+<text x="40" y="106" font-size="12" fill="#6b7280" font-weight="normal" text-anchor="start">官方中文：平台文档 zh-CN 421 页，Claude Code 文档 zh-CN 227 页；工程博客无官方中文。颜色：蓝=平台 · 绿=Claude Code · 橙=周边 · 黄=本月重点。</text>
+<rect x="40" y="130" width="540" height="1040" rx="12" fill="#fbfbfa" stroke="#e5e7eb" stroke-width="1.0"/>
+<rect x="40" y="130" width="540" height="54" rx="12" fill="#eef4ff" stroke="#4285f4" stroke-width="1.4"/>
+<rect x="40" y="172" width="540" height="12" fill="#eef4ff"/>
+<text x="60" y="165" font-size="16" fill="#111827" font-weight="700" text-anchor="start">① 开发者平台文档  platform.claude.com/docs</text>
+<rect x="60" y="202" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="60" y="206" width="6" height="97" rx="2" fill="#4285f4"/>
+<text x="78" y="229" font-size="14" fill="#111827" font-weight="700" text-anchor="start">入门</text>
+<text x="78" y="254" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Start building · Quickstart · Get API key</text>
+<text x="78" y="273" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">模型概览 · 价格 · 选哪个模型</text>
+<text x="78" y="292" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start"></text>
+<rect x="60" y="317" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="60" y="321" width="6" height="97" rx="2" fill="#4285f4"/>
+<text x="78" y="344" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Build with Claude（核心能力）</text>
+<text x="78" y="369" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Messages API · 流式 · 批处理 · prompt caching · thinking</text>
+<text x="78" y="388" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">上下文窗口 · 压缩 (compaction) · context editing · effort</text>
+<text x="78" y="407" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">结构化输出 · 引用 · 视觉/PDF/文件 · embeddings · token counting</text>
+<rect x="60" y="432" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="60" y="436" width="6" height="97" rx="2" fill="#4285f4"/>
+<text x="78" y="459" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Agents &amp; Tools（工具与协议）</text>
+<text x="78" y="484" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">tool use：定义 · 调用 · 并行 · 严格模式 · 工具搜索 · tool runner</text>
+<text x="78" y="503" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">server tools：web search/fetch · code execution；内置：bash · text editor</text>
+<text x="78" y="522" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">computer use · memory tool · MCP connector / remote / tunnels · Agent Skills</text>
+<rect x="60" y="547" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="60" y="551" width="6" height="97" rx="2" fill="#4285f4"/>
+<text x="78" y="574" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Managed Agents（托管 Agent）</text>
+<text x="78" y="599" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Session · 沙箱 · 文件 · 权限策略 · 预算 · 事件流</text>
+<text x="78" y="618" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">多 agent 编排 · 自托管沙箱 · 风险检测 · Dreams</text>
+<text x="78" y="637" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">部署（K8s/Docker）· 观测 / usage · 自建 worker</text>
+<rect x="60" y="662" width="500" height="105" rx="8" fill="#fffbeb" stroke="#f9ab00" stroke-width="1.4"/>
+<rect x="60" y="666" width="6" height="97" rx="2" fill="#f9ab00"/>
+<text x="78" y="689" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Best practices &amp; Test &amp; Evaluate（评测在这里）</text>
+<text x="78" y="714" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Prompt engineering · Prompting best practices · 用例指南</text>
+<text x="78" y="733" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Define success and build evaluations ← 评测入口</text>
+<text x="78" y="752" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Guardrails：幻觉 · 注入/jailbreak · 提示泄露 · 一致性 · 延迟 · 流式拒答</text>
+<rect x="60" y="777" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="60" y="781" width="6" height="97" rx="2" fill="#4285f4"/>
+<text x="78" y="804" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Models &amp; pricing</text>
+<text x="78" y="829" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">模型总览（Fable / Mythos / Opus / Sonnet / Haiku）</text>
+<text x="78" y="848" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">选型 · 价格 · 迁移 · 弃用 · Model cards</text>
+<text x="78" y="867" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">System prompts · API credits</text>
+<rect x="60" y="892" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="60" y="896" width="6" height="97" rx="2" fill="#4285f4"/>
+<text x="78" y="919" font-size="14" fill="#111827" font-weight="700" text-anchor="start">SDK / CLI / libraries</text>
+<text x="78" y="944" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Python · TypeScript · Java · Go · Ruby · PHP · C# SDK</text>
+<text x="78" y="963" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">ant CLI：认证 · 脚本 · 自动化 · apply（资源即代码）</text>
+<text x="78" y="982" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Terraform provider · OpenAI SDK 兼容 · 中间件 · Apple Foundation Models</text>
+<rect x="60" y="1007" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="60" y="1011" width="6" height="97" rx="2" fill="#4285f4"/>
+<text x="78" y="1034" font-size="14" fill="#111827" font-weight="700" text-anchor="start">API Reference &amp; Admin</text>
+<text x="78" y="1059" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">API 概览 · 版本/迁移 · 错误 · 速率限制 · 服务层级 · 区域</text>
+<text x="78" y="1078" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">API keys · 组织/工作区 · 认证 · WIF · CMEK · App Attest</text>
+<text x="78" y="1097" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Admin API · 使用/成本分析 · OpenTelemetry spans · 发布说明</text>
+<rect x="600" y="130" width="540" height="1040" rx="12" fill="#fbfbfa" stroke="#e5e7eb" stroke-width="1.0"/>
+<rect x="600" y="130" width="540" height="54" rx="12" fill="#eef7f0" stroke="#34a853" stroke-width="1.4"/>
+<rect x="600" y="172" width="540" height="12" fill="#eef7f0"/>
+<text x="620" y="165" font-size="16" fill="#111827" font-weight="700" text-anchor="start">② Claude Code / Agent SDK  code.claude.com/docs</text>
+<rect x="620" y="202" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="620" y="206" width="6" height="97" rx="2" fill="#34a853"/>
+<text x="638" y="229" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Getting started</text>
+<text x="638" y="254" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Overview · Quickstart · How it works · 扩展概述</text>
+<text x="638" y="273" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">.claude 目录 · 上下文窗口 · prompt caching · 记忆（CLAUDE.md）</text>
+<text x="638" y="292" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">sessions · 工作流 · 最佳实践 · 平台（CLI/IDE/Desktop/Web/手机/Chrome）</text>
+<rect x="620" y="317" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="620" y="321" width="6" height="97" rx="2" fill="#34a853"/>
+<text x="638" y="344" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Build with Claude Code</text>
+<text x="638" y="369" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Agents &amp; 并行：subagents · agent teams · workflows · worktrees</text>
+<text x="638" y="388" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">MCP · Skills · Artifacts · 自动化（hooks · channels · 定时任务）</text>
+<text x="638" y="407" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">headless/Agent SDK 入口 · 大型代码库 · troubleshooting</text>
+<rect x="620" y="432" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="620" y="436" width="6" height="97" rx="2" fill="#34a853"/>
+<text x="638" y="459" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Plugins</text>
+<text x="638" y="484" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">概览 · 安装/管理 · 官方市场 · 安全与信任</text>
+<text x="638" y="503" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">创建：components · dependencies · evals · publish · measure</text>
+<text x="638" y="522" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Mods：界面 · 事件 · API</text>
+<rect x="620" y="547" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="620" y="551" width="6" height="97" rx="2" fill="#34a853"/>
+<text x="638" y="574" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Agent SDK</text>
+<text x="638" y="599" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Overview · Quickstart · agent loop · sessions · 流式/结构化输出</text>
+<text x="638" y="618" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">自定义工具 · MCP · subagents · 权限 · hooks · checkpointing</text>
+<text x="638" y="637" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">成本追踪 · OpenTelemetry · 部署/安全 · TS &amp; Python reference</text>
+<rect x="620" y="662" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="620" y="666" width="6" height="97" rx="2" fill="#34a853"/>
+<text x="638" y="689" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Configuration</text>
+<text x="638" y="714" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Settings 文件与优先级 · 权限模式 · BASH sandbox</text>
+<text x="638" y="733" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">环境（云 / 自托管）· 模型 / effort / fast mode / advisor</text>
+<text x="638" y="752" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">输出样式 · 终端 · 状态栏 · 语音 · 无障碍</text>
+<rect x="620" y="777" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="620" y="781" width="6" height="97" rx="2" fill="#34a853"/>
+<text x="638" y="804" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Admin · Security · Enterprise</text>
+<text x="638" y="829" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">成本 · 监控（OTel）· 分析 · 安全 · 数据使用 · ZDR · HIPAA</text>
+<text x="638" y="848" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">企业部署：Bedrock / Google Cloud（原 Vertex）/ Foundry / AWS</text>
+<text x="638" y="867" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Gateway：Claude apps gateway / 其他 LLM gateway · Dev containers</text>
+<rect x="620" y="892" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="620" y="896" width="6" height="97" rx="2" fill="#34a853"/>
+<text x="638" y="919" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Code Review, PR &amp; CI</text>
+<text x="638" y="944" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Code Review · PR Steward · Claude Approvals · /ship · /steward</text>
+<text x="638" y="963" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">/code-review · ultrareview · 安全扫描（security-guidance / claude-security）</text>
+<text x="638" y="982" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">GitHub Actions · GitLab CI · GitHub Enterprise Server</text>
+<rect x="620" y="1007" width="500" height="105" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="620" y="1011" width="6" height="97" rx="2" fill="#34a853"/>
+<text x="638" y="1034" font-size="14" fill="#111827" font-weight="700" text-anchor="start">Reference</text>
+<text x="638" y="1059" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">CLI reference · commands · 环境变量 · tools reference</text>
+<text x="638" y="1078" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">交互模式 · checkpointing · hooks reference · channels reference</text>
+<text x="638" y="1097" font-size="11.5" fill="#4b5563" font-weight="normal" text-anchor="start">Glossary</text>
+<rect x="1160" y="130" width="400" height="1040" rx="12" fill="#fbfbfa" stroke="#e5e7eb" stroke-width="1.0"/>
+<rect x="1160" y="130" width="400" height="54" rx="12" fill="#fff7e0" stroke="#f9ab00" stroke-width="1.4"/>
+<rect x="1160" y="172" width="400" height="12" fill="#fff7e0"/>
+<text x="1180" y="165" font-size="16" fill="#111827" font-weight="700" text-anchor="start">③ 周边资源 &amp; 中文覆盖</text>
+<rect x="1180" y="202" width="360" height="185" rx="8" fill="#fffbeb" stroke="#f9ab00" stroke-width="1.4"/>
+<rect x="1180" y="206" width="6" height="177" rx="2" fill="#f9ab00"/>
+<text x="1198" y="229" font-size="13" fill="#111827" font-weight="700" text-anchor="start">Engineering blog（评测文章在这里）</text>
+<text x="1198" y="254" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">anthropic.com/engineering</text>
+<text x="1198" y="273" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">Building effective agents</text>
+<text x="1198" y="292" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">Writing tools for agents</text>
+<text x="1198" y="311" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">Demystifying evals for AI agents  ★ 本月 Day 1</text>
+<text x="1198" y="330" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">Effective harnesses / long-running agents</text>
+<text x="1198" y="349" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">Advanced tool use / 研究文章</text>
+<rect x="1180" y="397" width="360" height="100" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="1180" y="401" width="6" height="92" rx="2" fill="#f9ab00"/>
+<text x="1198" y="424" font-size="13" fill="#111827" font-weight="700" text-anchor="start">Claude Cookbook</text>
+<text x="1198" y="449" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">platform.claude.com/cookbook</text>
+<text x="1198" y="468" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">Recipes：工具调用 · tool evaluation · RAG</text>
+<text x="1198" y="487" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">context compaction 等实战示例</text>
+<rect x="1180" y="507" width="360" height="100" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="1180" y="511" width="6" height="92" rx="2" fill="#f9ab00"/>
+<text x="1198" y="534" font-size="13" fill="#111827" font-weight="700" text-anchor="start">Claude Academy</text>
+<text x="1198" y="559" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">academy.claude.com（有中文课程）</text>
+<text x="1198" y="578" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">Claude 101 · Claude Code 101 · Platform 101</text>
+<text x="1198" y="597" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">MCP 入门/高级 · Subagents · Tool use</text>
+<rect x="1180" y="617" width="360" height="80" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="1180" y="621" width="6" height="72" rx="2" fill="#f9ab00"/>
+<text x="1198" y="644" font-size="13" fill="#111827" font-weight="700" text-anchor="start">MCP 文档</text>
+<text x="1198" y="669" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">modelcontextprotocol.io</text>
+<text x="1198" y="688" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">协议规范 · SDK · 服务器/客户端</text>
+<rect x="1180" y="707" width="360" height="110" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="1180" y="711" width="6" height="102" rx="2" fill="#f9ab00"/>
+<text x="1198" y="734" font-size="13" fill="#111827" font-weight="700" text-anchor="start">官方中文覆盖</text>
+<text x="1198" y="759" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">平台文档 zh-CN：421 页</text>
+<text x="1198" y="778" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">Claude Code zh-CN：227 页</text>
+<text x="1198" y="797" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">Academy：部分中文课程</text>
+<rect x="1180" y="827" width="360" height="110" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="1180" y="831" width="6" height="102" rx="2" fill="#f9ab00"/>
+<text x="1198" y="854" font-size="13" fill="#111827" font-weight="700" text-anchor="start">我们在这个体系里的位置</text>
+<text x="1198" y="879" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">本月只走：Test &amp; Evaluate + 工程博客评测文</text>
+<text x="1198" y="898" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">其余模块：按需查，不系统学</text>
+<text x="1198" y="917" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">Day 2 起：论文与公开基准（仍属评测）</text>
+<rect x="1180" y="947" width="360" height="130" rx="8" fill="#ffffff" stroke="#d1d5db" stroke-width="1.0"/>
+<rect x="1180" y="951" width="6" height="122" rx="2" fill="#f9ab00"/>
+<text x="1198" y="974" font-size="13" fill="#111827" font-weight="700" text-anchor="start">建议阅读顺序</text>
+<text x="1198" y="999" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">1 平台入门 → 2 Build with Claude</text>
+<text x="1198" y="1018" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">3 Agents &amp; Tools → 4 Claude Code / Agent SDK</text>
+<text x="1198" y="1037" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">5 Test &amp; Evaluate（本月重点）→ 6 工程博客</text>
+<text x="1198" y="1056" font-size="11" fill="#4b5563" font-weight="normal" text-anchor="start">中文：先读 zh-CN 文档，博客看翻译/导读</text>
+<text x="40" y="1210" font-size="11" fill="#9ca3af" font-weight="normal" text-anchor="start">来源：platform.claude.com/llms.txt · code.claude.com/docs/llms.txt（2026-12 抓取）　｜　本图：shared/anthropic-docs-system-map</text>
+</svg>
