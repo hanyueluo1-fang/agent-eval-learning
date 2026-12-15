@@ -1,6 +1,6 @@
 ---
 day: 30
-date: 2027-01-22
+date: 2027-01-25
 week: 6
 title: 总复盘与作品集
 status: planned

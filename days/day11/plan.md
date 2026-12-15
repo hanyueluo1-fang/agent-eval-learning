@@ -1,6 +1,6 @@
 ---
 day: 11
-date: 2026-12-28
+date: 2026-12-29
 week: 3
 title: SWE-bench
 status: planned

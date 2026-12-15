@@ -1,6 +1,6 @@
 ---
 day: 02
-date: 2026-12-15
+date: 2026-12-16
 week: 1
 title: 三类 grader 与两类评测
 status: planned

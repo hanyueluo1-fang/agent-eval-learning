@@ -1,4 +1,4 @@
-# Week 5 · 能跑 baseline、能做统计、能写报告（1/11–1/15）
+# Week 5 · 能跑 baseline、能做统计、能写报告（1/12–1/18）
 
 > 本周目标、验收清单、日程都在这一页；日目标看每天的 `dayNN.md`。
 
@@ -24,11 +24,11 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 21 | 1/11 一 | 跑 baseline | [day21](../days/day21/plan.md) |
-| 22 | 1/12 二 | 统计与可视化 | [day22](../days/day22/plan.md) |
-| 23 | 1/13 三 | 失败分析 | [day23](../days/day23/plan.md) |
-| 24 | 1/14 四 | 修一版 | [day24](../days/day24/plan.md) |
-| 25 | 1/15 五 | 报告 v1 | [day25](../days/day25/plan.md) |
+| 21 | 1/12 二 | 跑 baseline | [day21](../days/day21/plan.md) |
+| 22 | 1/13 三 | 统计与可视化 | [day22](../days/day22/plan.md) |
+| 23 | 1/14 四 | 失败分析 | [day23](../days/day23/plan.md) |
+| 24 | 1/15 五 | 修一版 | [day24](../days/day24/plan.md) |
+| 25 | 1/18 一 | 报告 v1 | [day25](../days/day25/plan.md) |
 
 ## 周报
 

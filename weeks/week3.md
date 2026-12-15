@@ -1,7 +1,7 @@
-# Week 3 · 能读懂编码 / 工具 / 多轮类基准，并能批判（12/28–1/1）
+# Week 3 · 能读懂编码 / 工具 / 多轮类基准，并能批判（12/29–1/4）
 
 > 本周目标、验收清单、日程都在这一页；日目标看每天的 `dayNN.md`。
-> 注意：1/1 元旦，D15 任务量减半，只做审计与半月复盘。
+> 注意：1/4 元旦，D15 任务量减半，只做审计与半月复盘。
 
 ## 周目标
 
@@ -25,11 +25,11 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 11 | 12/28 一 | SWE-bench | [day11](../days/day11/plan.md) |
-| 12 | 12/29 二 | Terminal-Bench 与 BFCL | [day12](../days/day12/plan.md) |
-| 13 | 12/30 三 | τ-bench | [day13](../days/day13/plan.md) |
-| 14 | 12/31 四 | τ²、TheAgentCompany 与 MLE-bench | [day14](../days/day14/plan.md) |
-| 15 | 1/1 五 | 基准审计与半月复盘（减半） | [day15](../days/day15/plan.md) |
+| 11 | 12/29 二 | SWE-bench | [day11](../days/day11/plan.md) |
+| 12 | 12/30 三 | Terminal-Bench 与 BFCL | [day12](../days/day12/plan.md) |
+| 13 | 12/31 四 | τ-bench | [day13](../days/day13/plan.md) |
+| 14 | 1/1 五 | τ²、TheAgentCompany 与 MLE-bench | [day14](../days/day14/plan.md) |
+| 15 | 1/4 一 | 基准审计与半月复盘（减半） | [day15](../days/day15/plan.md) |
 
 ## 周报
 

@@ -1,6 +1,6 @@
 ---
 day: 18
-date: 2027-01-06
+date: 2027-01-07
 week: 4
 title: LLM judge 与校准
 status: planned

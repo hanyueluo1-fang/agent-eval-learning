@@ -1,6 +1,6 @@
 ---
 day: 12
-date: 2026-12-29
+date: 2026-12-30
 week: 3
 title: Terminal-Bench 与 BFCL
 status: planned

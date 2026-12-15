@@ -1,6 +1,6 @@
 ---
 day: 08
-date: 2026-12-23
+date: 2026-12-24
 week: 2
 title: OSWorld：执行式评测
 status: planned

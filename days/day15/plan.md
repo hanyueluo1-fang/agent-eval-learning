@@ -1,6 +1,6 @@
 ---
 day: 15
-date: 2027-01-01
+date: 2027-01-04
 week: 3
 title: 基准审计与半月复盘
 status: planned

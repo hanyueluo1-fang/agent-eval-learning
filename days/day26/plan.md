@@ -1,6 +1,6 @@
 ---
 day: 26
-date: 2027-01-18
+date: 2027-01-19
 week: 6
 title: 在线评测与监控
 status: planned

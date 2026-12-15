@@ -1,6 +1,6 @@
 ---
 day: 19
-date: 2027-01-07
+date: 2027-01-08
 week: 4
 title: harness
 status: planned

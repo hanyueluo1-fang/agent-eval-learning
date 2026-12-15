@@ -1,6 +1,6 @@
 ---
 day: 06
-date: 2026-12-21
+date: 2026-12-22
 week: 2
 title: GAIA 与 AgentBench
 status: planned

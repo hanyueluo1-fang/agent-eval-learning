@@ -1,4 +1,4 @@
-# Week 4 · 能出题、能写 grader、能搭 harness（1/4–1/8）
+# Week 4 · 能出题、能写 grader、能搭 harness（1/5–1/11）
 
 > 本周目标、验收清单、日程都在这一页；日目标看每天的 `dayNN.md`。
 
@@ -24,11 +24,11 @@
 
 | Day | 日期 | 主题 | 文档 |
 |---|---|---|---|
-| 16 | 1/4 一 | 题库设计 | [day16](../days/day16/plan.md) |
-| 17 | 1/5 二 | 代码 grader | [day17](../days/day17/plan.md) |
-| 18 | 1/6 三 | LLM judge 与校准 | [day18](../days/day18/plan.md) |
-| 19 | 1/7 四 | harness | [day19](../days/day19/plan.md) |
-| 20 | 1/8 五 | 多轮与用户模拟 | [day20](../days/day20/plan.md) |
+| 16 | 1/5 二 | 题库设计 | [day16](../days/day16/plan.md) |
+| 17 | 1/6 三 | 代码 grader | [day17](../days/day17/plan.md) |
+| 18 | 1/7 四 | LLM judge 与校准 | [day18](../days/day18/plan.md) |
+| 19 | 1/8 五 | harness | [day19](../days/day19/plan.md) |
+| 20 | 1/11 一 | 多轮与用户模拟 | [day20](../days/day20/plan.md) |
 
 ## 周报
 

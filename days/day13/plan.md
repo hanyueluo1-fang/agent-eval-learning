@@ -1,6 +1,6 @@
 ---
 day: 13
-date: 2026-12-30
+date: 2026-12-31
 week: 3
 title: τ-bench
 status: planned

@@ -1,6 +1,6 @@
 ---
 day: 28
-date: 2027-01-20
+date: 2027-01-21
 week: 6
 title: 成本-质量-延迟与安全
 status: planned

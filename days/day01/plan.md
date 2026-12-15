@@ -1,6 +1,6 @@
 ---
 day: 01
-date: 2026-12-14
+date: 2026-12-15
 week: 1
 title: 评测的解剖
 status: planned

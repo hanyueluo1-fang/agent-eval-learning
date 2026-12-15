@@ -1,6 +1,6 @@
 ---
 day: 03
-date: 2026-12-16
+date: 2026-12-17
 week: 1
 title: 非确定性：pass@k 与 pass^k
 status: planned

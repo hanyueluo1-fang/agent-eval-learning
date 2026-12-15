@@ -1,6 +1,6 @@
 ---
 day: 14
-date: 2026-12-31
+date: 2027-01-01
 week: 3
 title: τ²、TheAgentCompany 与 MLE-bench
 status: planned

@@ -1,6 +1,6 @@
 ---
 day: 09
-date: 2026-12-24
+date: 2026-12-25
 week: 2
 title: BrowseComp：难而可验证
 status: planned

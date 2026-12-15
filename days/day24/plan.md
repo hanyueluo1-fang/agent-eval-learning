@@ -1,6 +1,6 @@
 ---
 day: 24
-date: 2027-01-14
+date: 2027-01-15
 week: 5
 title: 修一版
 status: planned

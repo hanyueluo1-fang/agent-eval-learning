@@ -43,7 +43,7 @@
 
 > 每天的必读（含章节）、选读、动手材料，直接写在当天的 `days/dayNN/plan.md` 里，不再单独维护材料文件。
 
-### Week 1（12/14–12/18）· 能解剖一次评测
+### Week 1（12/15–12/21）· 能解剖一次评测
 
 **周目标**：给定任意一个 Agent 评测方案，你能拆出它的任务、试次、评分器、轨迹、终态，并判断它的非确定性处理是否合格。
 
@@ -61,7 +61,7 @@
 
 **产出**：`shared/notes/glossary.md`、`shared/notes/eval-spec.md`、`days/day01/code/passk.py`、`shared/reports/weekly/week01.md`
 
-### Week 2（12/21–12/25）· 能读懂通用/网页/电脑类基准
+### Week 2（12/22–12/28）· 能读懂通用/网页/电脑类基准
 
 **周目标**：拿到一个公开基准，你能在 30 分钟内说清它测什么能力、环境怎么造、评分器怎么算、结论可不可信。
 
@@ -79,7 +79,7 @@
 
 **产出**：`shared/data/gaia-sample.md`、`days/day07/code/state_assert.py`、`shared/notes/env-bench-checklist.md`、`shared/reports/benchmark-matrix.md`
 
-### Week 3（12/28–1/1）· 能读懂编码/工具/多轮类基准，并能批判
+### Week 3（12/29–1/4）· 能读懂编码/工具/多轮类基准，并能批判
 
 **周目标**：你能解释编码基准的判定逻辑、多轮基准的状态判分，并能指出至少 3 个公开基准的具体缺陷。
 
@@ -97,7 +97,7 @@
 
 **产出**：`days/day12/code/bfcl_run.py`、`shared/data/tau-results.csv`、`shared/reports/halfway-review.md`
 
-### Week 4（1/4–1/8）· 能出题、能写 grader、能搭 harness
+### Week 4（1/5–1/11）· 能出题、能写 grader、能搭 harness
 
 **周目标**：把 Week 1 的评测规格变成可运行的东西：20 题题库、3 类 grader、一个 user simulator、一条能跑完的命令。
 
@@ -115,7 +115,7 @@
 
 **产出**：`shared/data/tasks.jsonl`、`days/day17/code/graders.py`、`days/day18/code/judge.py`、`days/day19/code/run_eval.py`、`days/day20/code/user_sim.py`
 
-### Week 5（1/11–1/15）· 能跑 baseline、能做统计、能写报告
+### Week 5（1/12–1/18）· 能跑 baseline、能做统计、能写报告
 
 **周目标**：你能独立跑出一份带置信区间、成本、延迟、失败分析的 baseline 报告，并用它指导一次修改。
 
@@ -133,7 +133,7 @@
 
 **产出**：`shared/data/raw/baseline-raw.csv`、`days/day22/code/stats.py`、`shared/reports/failure-analysis.md`、`shared/reports/baseline-v1.md`
 
-### Week 6（1/18–1/22）· 能设计生产化方案，并完成终验
+### Week 6（1/19–1/25）· 能设计生产化方案，并完成终验
 
 **周目标**：你能把离线评测接进开发流程：在线监控、回归门禁、成本权衡、安全用例，并从零复跑整套东西。
 
@@ -162,61 +162,61 @@
 
 | Day | 日期 | 今日目标（结束后能做到） | 证据 | 核心任务 | 可延后 |
 |---|---|---|---|---|---|
-| 1 | 12/14 一 | 能定义 task/trial/grader/transcript/outcome/harness 并各配一个自己项目的例子；能写 pass^k 公式并解释 k↑ 为何下降 | 术语表 12 条齐全；`passk.py` 与手算 3 组数一致 | 读 Anthropic 全文；填术语表；写 `passk.py` | Google 白皮书前 1/3 |
-| 2 | 12/15 二 | 给定 10 个判定需求，能正确分配 code/judge/human；能区分 capability/regression 并各出 3 题 | 8 条 grader 草案（≥3 可执行）；eval-spec 有分区 | 读 grader 章节；写 8 条；eval-spec v0.1 | 白皮书剩余 |
-| 3 | 12/16 三 | 能解释单次运行不能下结论；能算两种指标并画出随 k 的分叉；能设计 repeat 方案 | 模拟图；5 题 × 3 次的方差数据 | 模拟实验 + 真跑 5 题 | τ-bench 只读 §3 |
-| 4 | 12/17 四 | 能算一次评测的 token/金额/时间成本；能说出不计成本的 3 个错误结论 | 3 方案预算表；3 个反例 | 读《AI Agents That Matter》；做预算表 | 无 |
-| 5 | 12/18 五 | 不看笔记讲清本周 5 个概念；eval-spec 达到「别人能复现」 | 自测 10 题 ≥8 对；周报；eval-spec v1 | 评测栈图；补账；周报 | 综述只读摘要 |
+| 1 | 12/15 二 | 能定义 task/trial/grader/transcript/outcome/harness 并各配一个自己项目的例子；能写 pass^k 公式并解释 k↑ 为何下降 | 术语表 12 条齐全；`passk.py` 与手算 3 组数一致 | 读 Anthropic 全文；填术语表；写 `passk.py` | Google 白皮书前 1/3 |
+| 2 | 12/16 三 | 给定 10 个判定需求，能正确分配 code/judge/human；能区分 capability/regression 并各出 3 题 | 8 条 grader 草案（≥3 可执行）；eval-spec 有分区 | 读 grader 章节；写 8 条；eval-spec v0.1 | 白皮书剩余 |
+| 3 | 12/17 四 | 能解释单次运行不能下结论；能算两种指标并画出随 k 的分叉；能设计 repeat 方案 | 模拟图；5 题 × 3 次的方差数据 | 模拟实验 + 真跑 5 题 | τ-bench 只读 §3 |
+| 4 | 12/18 五 | 能算一次评测的 token/金额/时间成本；能说出不计成本的 3 个错误结论 | 3 方案预算表；3 个反例 | 读《AI Agents That Matter》；做预算表 | 无 |
+| 5 | 12/21 一 | 不看笔记讲清本周 5 个概念；eval-spec 达到「别人能复现」 | 自测 10 题 ≥8 对；周报；eval-spec v1 | 评测栈图；补账；周报 | 综述只读摘要 |
 
 ### Week 2
 
 | Day | 日期 | 今日目标（结束后能做到） | 证据 | 核心任务 | 可延后 |
 |---|---|---|---|---|---|
-| 6 | 12/21 一 | 说出 GAIA 三级难度与判分方式；判断一个任务需要哪些工具、几步 | 5 题拆解表；GAIA/AgentBench 对比 | 读 GAIA + AgentBench；拆 5 题 | AgentBench 全子集 |
-| 7 | 12/22 二 | 解释「功能正确性」与「答案匹配」的区别；能写一个状态断言 | 3 个 eval 脚本摘要；`state_assert.py` 跑通 | 读 WebArena；读脚本；写 demo | 起 WebArena 环境 |
-| 8 | 12/23 三 | 列出环境型基准 12 项检查；解释 VM 隔离的必要性 | 清单；1 个任务 setup/eval 分析 | 读 OSWorld；分析 1 个任务 | 真跑 OSWorld |
-| 9 | 12/24 四 | 能设计「难但可验证」的题；能判断一道题是否可验证 | 5 道自拟题 + 判分规则；1 题实测 | 读 BrowseComp；出题 | 多模型对比 |
-| 10 | 12/25 五 | 矩阵每个结论有出处；能选出 W3 实跑对象并说明理由 | 矩阵 v1；周报；W3 计划 | 矩阵；周验收 | 补读 |
+| 6 | 12/22 二 | 说出 GAIA 三级难度与判分方式；判断一个任务需要哪些工具、几步 | 5 题拆解表；GAIA/AgentBench 对比 | 读 GAIA + AgentBench；拆 5 题 | AgentBench 全子集 |
+| 7 | 12/23 三 | 解释「功能正确性」与「答案匹配」的区别；能写一个状态断言 | 3 个 eval 脚本摘要；`state_assert.py` 跑通 | 读 WebArena；读脚本；写 demo | 起 WebArena 环境 |
+| 8 | 12/24 四 | 列出环境型基准 12 项检查；解释 VM 隔离的必要性 | 清单；1 个任务 setup/eval 分析 | 读 OSWorld；分析 1 个任务 | 真跑 OSWorld |
+| 9 | 12/25 五 | 能设计「难但可验证」的题；能判断一道题是否可验证 | 5 道自拟题 + 判分规则；1 题实测 | 读 BrowseComp；出题 | 多模型对比 |
+| 10 | 12/28 一 | 矩阵每个结论有出处；能选出 W3 实跑对象并说明理由 | 矩阵 v1；周报；W3 计划 | 矩阵；周验收 | 补读 |
 
 ### Week 3
 
 | Day | 日期 | 今日目标（结束后能做到） | 证据 | 核心任务 | 可延后 |
 |---|---|---|---|---|---|
-| 11 | 12/28 一 | 解释 fail-to-pass / pass-to-pass；手工判断一个 patch 是否通过 | 1 个 instance 的完整分析 | 读论文；读 harness；分析 | 真跑 SWE-bench |
-| 12 | 12/29 二 | 说出 BFCL 四类任务；跑 10 条并解释错误类型 | 跑分记录 + 错误分类 | 读 tbench/BFCL；跑 10 条 | Terminal-Bench 实跑 |
-| 13 | 12/30 三 | 解释 DB 终态判分与 pass^k；跑 10 题并定位失败环节 | 结果 CSV + 失败类型 | 读 τ-bench；跑 retail 10 题 | airline 域 |
-| 14 | 12/31 四 | 对比三者环境/评分/成本；判断哪个适合裁剪到自己场景 | 对比表 + 每个 3 条裁剪方案 | 速览三篇；做表 | 实跑 |
-| 15 | 1/1 五 | 每个基准给出「用/借/弃」；指出 3 个具体缺陷 | 矩阵 v2；半月复盘 | BetterBench/HAL/退役文；矩阵 v2 | 无（元旦减半） |
+| 11 | 12/29 二 | 解释 fail-to-pass / pass-to-pass；手工判断一个 patch 是否通过 | 1 个 instance 的完整分析 | 读论文；读 harness；分析 | 真跑 SWE-bench |
+| 12 | 12/30 三 | 说出 BFCL 四类任务；跑 10 条并解释错误类型 | 跑分记录 + 错误分类 | 读 tbench/BFCL；跑 10 条 | Terminal-Bench 实跑 |
+| 13 | 12/31 四 | 解释 DB 终态判分与 pass^k；跑 10 题并定位失败环节 | 结果 CSV + 失败类型 | 读 τ-bench；跑 retail 10 题 | airline 域 |
+| 14 | 1/1 五 | 对比三者环境/评分/成本；判断哪个适合裁剪到自己场景 | 对比表 + 每个 3 条裁剪方案 | 速览三篇；做表 | 实跑 |
+| 15 | 1/4 一 | 每个基准给出「用/借/弃」；指出 3 个具体缺陷 | 矩阵 v2；半月复盘 | BetterBench/HAL/退役文；矩阵 v2 | 无（元旦减半） |
 
 ### Week 4
 
 | Day | 日期 | 今日目标（结束后能做到） | 证据 | 核心任务 | 可延后 |
 |---|---|---|---|---|---|
-| 16 | 1/4 一 | 写出五要素齐全的题；判断一道题是否有歧义 | 20 题；两人独立判定一致率 ≥90% | 读 step 1–3；出 20 题；标注规范 | extended 8 题 |
-| 17 | 1/5 二 | 写终态/工具/格式三类断言；证明 grader 会红 | 3 类 grader + 3 个错例 + 单测 | 读 DeepEval；写 grader | 参数断言全覆盖 |
-| 18 | 1/6 三 | 写单维 rubric + Unknown；算 kappa 并据此改 rubric | kappa 前后对比 | 读 judge 综述；标 20 条；改 rubric | 多 judge 投票 |
-| 19 | 1/7 四 | 一条命令跑完题库并落 trace；处理超时/重试 | `run_eval.py` + 输出 JSON | 读 Inspect；接 harness | 并发优化 |
-| 20 | 1/8 五 | 写 user simulator；判断多轮失败是状态丢失还是规划错误 | 3 个多轮 case + 归因 | 读 τ²；写 simulator | 扩到 5 个 case |
+| 16 | 1/5 二 | 写出五要素齐全的题；判断一道题是否有歧义 | 20 题；两人独立判定一致率 ≥90% | 读 step 1–3；出 20 题；标注规范 | extended 8 题 |
+| 17 | 1/6 三 | 写终态/工具/格式三类断言；证明 grader 会红 | 3 类 grader + 3 个错例 + 单测 | 读 DeepEval；写 grader | 参数断言全覆盖 |
+| 18 | 1/7 四 | 写单维 rubric + Unknown；算 kappa 并据此改 rubric | kappa 前后对比 | 读 judge 综述；标 20 条；改 rubric | 多 judge 投票 |
+| 19 | 1/8 五 | 一条命令跑完题库并落 trace；处理超时/重试 | `run_eval.py` + 输出 JSON | 读 Inspect；接 harness | 并发优化 |
+| 20 | 1/11 一 | 写 user simulator；判断多轮失败是状态丢失还是规划错误 | 3 个多轮 case + 归因 | 读 τ²；写 simulator | 扩到 5 个 case |
 
 ### Week 5
 
 | Day | 日期 | 今日目标（结束后能做到） | 证据 | 核心任务 | 可延后 |
 |---|---|---|---|---|---|
-| 21 | 1/11 一 | 跑 20×3 并记录 pass@1 / pass^3 / 成本 / 延迟 | raw CSV | 跑 baseline | 扩展题 |
-| 22 | 1/12 二 | 算 bootstrap 置信区间；解释区间重叠意味着什么 | 图 + 结论 | 写 `stats.py` | 可视化美化 |
-| 23 | 1/13 三 | 按 taxonomy 归类失败；从 trace 定位根因 | top-5 失败假设 + 证据 | 读 10 条 trace | 全量 trace |
-| 24 | 1/14 四 | 提出可检验的修改假设；用 CI 判断改动是否显著 | 前后对比表 | 改 1–2 处；重跑 | 更多改动 |
-| 25 | 1/15 五 | 报告达到「别人 30 分钟复跑」标准 | `baseline-v1.md` + 复现命令 | 写报告 | 排版美化 |
+| 21 | 1/12 二 | 跑 20×3 并记录 pass@1 / pass^3 / 成本 / 延迟 | raw CSV | 跑 baseline | 扩展题 |
+| 22 | 1/13 三 | 算 bootstrap 置信区间；解释区间重叠意味着什么 | 图 + 结论 | 写 `stats.py` | 可视化美化 |
+| 23 | 1/14 四 | 按 taxonomy 归类失败；从 trace 定位根因 | top-5 失败假设 + 证据 | 读 10 条 trace | 全量 trace |
+| 24 | 1/15 五 | 提出可检验的修改假设；用 CI 判断改动是否显著 | 前后对比表 | 改 1–2 处；重跑 | 更多改动 |
+| 25 | 1/18 一 | 报告达到「别人 30 分钟复跑」标准 | `baseline-v1.md` + 复现命令 | 写报告 | 排版美化 |
 
 ### Week 6
 
 | Day | 日期 | 今日目标（结束后能做到） | 证据 | 核心任务 | 可延后 |
 |---|---|---|---|---|---|
-| 26 | 1/18 一 | 设计采样/在线 judge/漂移告警；区分离线与在线的盲区 | `monitoring.md` + mock dashboard | 读组合方法；设计 | 真接 Langfuse |
-| 27 | 1/19 二 | 切 holdout；写 CI 门禁；解释过拟合信号 | 门禁红/绿各验证一次 | 切分；写 `gate.py` | 接 GitHub Actions |
-| 28 | 1/20 三 | 画成本-质量 Pareto；设计 10 条安全用例 | 图 + `safety.md` | 计算；写用例 | 红队扩展 |
-| 29 | 1/21 四 | 从零按 README 复跑成功 | `repro.ps1` + 一次干净跑 | 复跑；修断点 | 文档润色 |
-| 30 | 1/22 五 | 通过终审清单；能讲 10 分钟 | `final.md` + 分享稿 + 重读清单 | 终审；复盘 | 无 |
+| 26 | 1/19 二 | 设计采样/在线 judge/漂移告警；区分离线与在线的盲区 | `monitoring.md` + mock dashboard | 读组合方法；设计 | 真接 Langfuse |
+| 27 | 1/20 三 | 切 holdout；写 CI 门禁；解释过拟合信号 | 门禁红/绿各验证一次 | 切分；写 `gate.py` | 接 GitHub Actions |
+| 28 | 1/21 四 | 画成本-质量 Pareto；设计 10 条安全用例 | 图 + `safety.md` | 计算；写用例 | 红队扩展 |
+| 29 | 1/22 五 | 从零按 README 复跑成功 | `repro.ps1` + 一次干净跑 | 复跑；修断点 | 文档润色 |
+| 30 | 1/25 一 | 通过终审清单；能讲 10 分钟 | `final.md` + 分享稿 + 重读清单 | 终审；复盘 | 无 |
 
 ---
 
@@ -246,7 +246,7 @@
 
 ### 4.4 缓冲日
 
-第 7 周周一至周三（1/25–1/27）为缓冲日，**仅在欠账 >2 天或终审有未过项时启用**。缓冲日只做补验收和补证据，不学新东西。不启用就提前结束。
+Day 30 之后的三个工作日（1/26–1/28）为缓冲日，**仅在欠账 >2 天或终审有未过项时启用**。缓冲日只做补验收和补证据，不学新东西。不启用就提前结束。
 
 ---
 

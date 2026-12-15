@@ -1,6 +1,6 @@
 ---
 day: 07
-date: 2026-12-22
+date: 2026-12-23
 week: 2
 title: WebArena：功能正确性
 status: planned
