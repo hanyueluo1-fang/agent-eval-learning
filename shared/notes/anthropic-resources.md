@@ -2,7 +2,9 @@
 
 按学习目的整理，更新于 2026-12-15。橙色是我建议开发者优先收藏的入口，分类和阅读顺序为本仓库整理。下方优先链接官方简体中文页面，英文文章配中文导读。
 
-![按七类学习目的整理的二十一个官方入口](../anthropic-learning-map.png)
+![Anthropic 官方资料架构图（预览）](../anthropic-atlas.png)
+
+交互版：[anthropic-atlas.html](../anthropic-atlas.html)（浏览器打开可搜索、筛选、导出）
 
 ## 从自己的目标出发
 
